@@ -53,7 +53,7 @@
         "eslint": "^10.11.0",
         "eslint-config-prettier": "^10.1.8",
         "execa": "^10.0.1",
-        "glob": "^13.0.6",
+        "glob": "^14.0.6",
         "html-webpack-plugin": "^5.6.8",
         "less": "^4.9.1",
         "less-loader": "^13.0.0",
